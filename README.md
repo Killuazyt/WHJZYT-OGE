@@ -1,5 +1,5 @@
 # 王恒基 and 郑宇涛
-使用了rschange的数据增强，迁移了farseg的思想并做了修改，感谢这2个项目
+使用了rschange的数据增强，迁移了farseg的思想并做了修改，感谢这2个项目，使用了mit-b2的权重，感谢老黄，需要手动下载mit-b2的权重放入"\models\mit-b2"文件夹下
 # S2B-FieldNet
 
 第一届“东方航天港杯”开放地球引擎（OGE）应用创新大赛，赛道三，武汉一号耕地二值语义分割。参赛编号 **OGE2026-T0053**，团队 **满天下**。
@@ -56,4 +56,4 @@ docker run --rm --gpus 1 --network none \
 
 本研究所使用的语义分割样本数据来源于 OGE 平台，版权归原作者所有。[OGE 平台](http://openge.org.cn/)
 
-预训练权重来自 NVIDIA `mit-b2`，固定版本 `3bb39e8739149c3777d0325349b2a6c32c6413db`，SHA-256 为 `4500b5665471b593e6757e15bcca5034f433fe3902fe8ec2b7230774a57f264f`。权重适用于非商业研究和评估。[NVIDIA MiT-B2](https://huggingface.co/nvidia/mit-b2/tree/3bb39e8739149c3777d0325349b2a6c32c6413db)
+预训练权重来自 NVIDIA `mit-b2`。权重适用于非商业研究和评估。[NVIDIA MiT-B2](https://huggingface.co/nvidia/mit-b2/tree/3bb39e8739149c3777d0325349b2a6c32c6413db)
