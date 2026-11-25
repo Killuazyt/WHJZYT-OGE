@@ -1,0 +1,9 @@
+{
+  "threshold": 0.5,
+  "inference_backend": {
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "cudnn_allow_tf32": false,
+    "matmul_allow_tf32": false
+  }
+}
