@@ -1,4 +1,4 @@
-# 王恒基 and 郑宇涛
+# GDS-WHJandZYT
 使用了rschange的数据增强，迁移了farseg的思想并做了修改，感谢这2个项目，使用了mit-b2的权重，感谢老黄，需要手动下载mit-b2的权重放入"\models\mit-b2"文件夹下
 # S2B-FieldNet
 
